@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Nutrición</title>
+    </head>
+    <body bgcolor="#FFFFFF">
+        <img src="IMG-20250707-WA0005.jpg" width=100%><br>
+        <img src="titulo.jpg" width=100%> 
+        <br>
+        <font color="#FFE4C4" size=5> <b>Servicios </b></font>
+        <font color="grey">
+            <ul>
+                <li>Control de peso</li>
+                <li>Prevención y tratamiento de enfermedades crónicas</li>
+            </ul>
+            <br>
+            Todas nuestras consultas incluyen análisis de composición corporal InBody, evaluación clínica nutricional, plan de alimentación individualizado, lista de productos recomendados, recomendaciones generales (ejercicio, estilo de vida, suplementación en caso necesario) y asesoría via Whatsapp.
+            <br>
+            *Todos nuestros paquetes tienen una vigencia de 6 meses a partir de la primera consulta
+        </font><br><br><br>
+        <form name="formulario_pedido_clasico" id="formulario_pedido_clasico" onchange="calculateTotal()" onkeyup="calculateTotal()"> 
+            
+            <table width="100%" border="0" cellpadding="5" cellspacing="0">
+                <tr bgcolor="#FFE4C4" align="center">
+                    <td><font size="4" color="white"><b>Consulta online o presencial</b></font></td>
+                    <td><font size="4" color="white"><b>Otros Servicios</b></font></td>
+                    <td><font size="4" color="white"><b>Preparación</b></font></td>
+                </tr> 
+                <tr>
+                    <td>
+                        <font color="grey">
+                            
+                            <input type="radio" name="consulta" id="consulta_1" value="850">Primera Consulta $850 MXN<br>
+                            <input type="radio" name="consulta" id="consulta_2" value="700">Seguimiento $700 MXN<br>
+                            <input type="radio" name="consulta" id="consulta_3" value="2000">Paquete de 3 Consultas $2,000 MXN<br>
+                            <input type="radio" name="consulta" id="consulta_4" value="5000">Paquete pareja $5,000 MXN <br>
+                        </font>
+                    </td>
+                    <td>
+                        <select name="otros_servicios" id="otros_servicios">
+                            <option value="0" id="analisis_0"><font color="grey">-- Sin servicio adicional --</font></option>
+                            <option value="200" id="analisis_200"><font color="grey">Análisis de Composición corporal Sin consulta + $200</font></option>
+                            <option value="1000" id="analisis_1000"><font color="grey">Análisis de Composición corporal con consulta + $1000</font></option>
+                        </select>
+                    </td>
+                    <td>
+                        <font color="grey">
+                            <input type="checkbox" name="preparacion_recetas" id="recetas" value="1000">Recetas $1,000<br>
+                            <input type="checkbox" name="preparacion_ejercicios" id="ejercicios" value="1000">Ejercicios $1,000<br>
+                            <input type="checkbox" name="preparacion_revista" id="revista" value="150">Revista semanal $150<br>
+                        </font>
+                    </td>
+                </tr> 
+            </table>
+            
+            <table>
+                <tr align="center">
+                    <img src="contacto.png.jpg" width=100%> 
+                </tr>
+            </table>
+            
+            <table width="70%" align="center" border="0" cellpadding="5" cellspacing="0">
+                <tr bgcolor="#FFE4C4" align="center">
+                    <th><font color ="white" size="3">AGENDA TU CITA</font><br></th>
+                    <th bgcolor="#FFE4C4"><font size="3" color="white" >TIPO DE PAGO</font><br></th>
+                    <th bgcolor="#FFE4C4"><font size="3"color="white">REQUIERE FACTURA?(si o no) </font><br></th>
+                </tr>
+                <tr>
+                    <td>
+                        Nombre<input type="text" name="nombre_cliente" id="nombre_cliente" size="25"><br>
+                        Domicilio<input type="text" name="domicilio_cliente" id="domicilio_cliente" size="25"><br>
+                    </td>
+                    <td>
+                        <select name="tipo_pago" id="tipo_pago">
+                            <option value="0" id="pago_efectivo">Efectivo +0%</option>
+                            <option value="0.06" id="pago_tarjeta">Tarjeta de Credito o Debito +6%</option>
+                            <option value="0.03" id="pago_transferencia">Transferencia Electronica + 3%</option>
+                        </select>
+                    </td> 
+                    <td>
+                        <input type="text" name="requiere_factura" id="requiere_factura" size="15"> 
+                    </td>
+                </tr> 
+            </table> 
+            <br>
+            <div style="text-align: center; padding: 15px; margin: 10px auto; width: 68%;">
+                <button type="button" onclick="calculateTotal()" style="background-color: #da9898; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">
+                    Calcular Total
+                </button>
+                <br><br>
+                    Total Estimado: 
+                    <span id="total_display" style="color: #d67a7a;">$0.00 MXN</span>
+                </div>
+            </div>
+            
+            <hr color="black">
+        </form>
+
+        <script src="script.js"></script>
+    </body>
+</html>
