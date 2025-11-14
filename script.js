@@ -31,7 +31,7 @@
 
                 const totalDisplay = document.getElementById('total_display');
                 if (totalDisplay) {
-                    
+                    totalDisplay.textContent = `$${total.toFixed(2) + ' MXN'}`;
                 }
             }
 
